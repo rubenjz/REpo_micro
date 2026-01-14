@@ -30,3 +30,13 @@
     $router->put('/books/{book}', 'BookController@update');
     $router->patch('/books/{book}', 'BookController@update');
     $router->delete('/books/{book}', 'BookController@destroy');
+
+    /**
+     * Publishers routes
+     */
+    $router->get('/publishers', 'PublisherController@index');
+    $router->get('/publishers/{id}', 'PublisherController@show');
+    $router->get('/publishers/{id}/books', 'PublisherController@books');
+    $router->post('/publishers', 'PublisherController@store');
+    $router->put('/publishers/{id}', 'PublisherController@update');
+    $router->delete('/publishers/{id}', 'PublisherController@destroy');
